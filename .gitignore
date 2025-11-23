@@ -1,0 +1,42 @@
+# Database configuration
+db.php
+
+# Session files  
+*session*
+sess_*
+
+# Log files
+*.log
+auto_detect.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+
+# Environment files
+.env
+.env.local
+
+# Sensitive data
+config.php
+*.key
+*.pem
+
+# Cache files
+.cache/
+*.cache
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,716 @@
+[2025-11-04 22:08:17] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"195c-46ae-986f-5f643f30d3c215378","CheckoutRequestID":"ws_CO_04112025220809988798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TK4EE9BIPL"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251104220816},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-04 22:08:29] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"195c-46ae-986f-5f643f30d3c215378","CheckoutRequestID":"ws_CO_04112025220809988798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TK4EE9BIPL"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251104220816},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-04 22:08:38] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"195c-46ae-986f-5f643f30d3c215378","CheckoutRequestID":"ws_CO_04112025220809988798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TK4EE9BIPL"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251104220816},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-04 22:08:43] ❌ Failed to connect to MikroTik
+[2025-11-04 22:08:52] ❌ Failed to connect to MikroTik
+[2025-11-04 22:09:01] ❌ Failed to connect to MikroTik
+[2025-11-14 12:30:35] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fdc6-4a2b-a2b0-c52820ff26e04571","CheckoutRequestID":"ws_CO_14112025123029023798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA5R2I"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114123034},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 12:30:35] ✅ Successfully updated transaction 163 as paid for phone 254798826821
+[2025-11-14 12:30:37] ✅ Connected to MikroTik successfully
+[2025-11-14 12:30:39] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 12:30:39] ✅ Using MikroTik profile: 'TESTING'
+[2025-11-14 12:30:42] ✅ Added user '254798826821' with profile 'TESTING'
+[2025-11-14 12:31:17] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fdc6-4a2b-a2b0-c52820ff26e04577","CheckoutRequestID":"ws_CO_14112025123109139798826821","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+[2025-11-14 12:31:17] ❌ Payment failed: Request Cancelled by user. (Code: 1032)
+[2025-11-14 12:53:13] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d9756","CheckoutRequestID":"ws_CO_14112025125306254798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA5RE1"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114125313},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 12:53:13] ✅ Successfully updated transaction 165 as paid for phone 254798826821
+[2025-11-14 12:53:14] ✅ Connected to MikroTik successfully
+[2025-11-14 12:53:16] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 12:53:16] ✅ Using MikroTik profile: 'TESTING'
+[2025-11-14 12:53:20] ✅ Added user '254798826821' with profile 'TESTING'
+[2025-11-14 17:02:43] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d93979","CheckoutRequestID":"ws_CO_14112025170234417798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6IG0"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114170243},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 17:02:43] ✅ Successfully updated transaction 166 as paid for phone 254798826821
+[2025-11-14 17:02:52] ✅ Connected to MikroTik successfully
+[2025-11-14 17:02:53] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 17:02:53] ✅ Using MikroTik profile: 'TESTING'
+[2025-11-14 17:02:53] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d93979","CheckoutRequestID":"ws_CO_14112025170234417798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6IG0"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114170243},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 17:02:53] ✅ Successfully updated transaction 164 as paid for phone 254798826821
+[2025-11-14 17:02:58] ✅ Connected to MikroTik successfully
+[2025-11-14 17:02:59] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 17:02:59] ✅ Using MikroTik profile: 'TESTING'
+[2025-11-14 17:03:01] ✅ Added user '254798826821' with profile 'TESTING'
+[2025-11-14 17:03:03] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d93979","CheckoutRequestID":"ws_CO_14112025170234417798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6IG0"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114170243},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 17:03:03] ✅ Successfully updated transaction 162 as paid for phone 254798826821
+[2025-11-14 17:03:05] ✅ Added user '254798826821' with profile 'TESTING'
+[2025-11-14 17:03:06] ✅ Connected to MikroTik successfully
+[2025-11-14 17:03:08] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 17:03:08] ✅ Using MikroTik profile: 'TESTING'
+[2025-11-14 17:03:16] ✅ Added user '254798826821' with profile 'TESTING'
+[2025-11-14 17:18:27] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d94163","CheckoutRequestID":"ws_CO_14112025171818535702479326","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEE1ABX2N"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114171826},{"Name":"PhoneNumber","Value":254702479326}]}}}}
+[2025-11-14 17:18:27] ✅ Successfully updated transaction 167 as paid for phone 254702479326
+[2025-11-14 17:18:29] ✅ Connected to MikroTik successfully
+[2025-11-14 17:18:30] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 17:18:30] ✅ Using MikroTik profile: 'TESTING'
+[2025-11-14 17:18:34] ✅ Added user '254702479326' with profile 'TESTING'
+[2025-11-14 17:31:51] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d94330","CheckoutRequestID":"ws_CO_14112025173143751798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6KIL"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114173150},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 17:31:51] ✅ Successfully updated transaction 168 as paid for phone 254798826821
+[2025-11-14 17:32:01] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d94330","CheckoutRequestID":"ws_CO_14112025173143751798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6KIL"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114173150},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 17:32:01] ✅ Successfully updated transaction 161 as paid for phone 254798826821
+[2025-11-14 17:32:11] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d94330","CheckoutRequestID":"ws_CO_14112025173143751798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6KIL"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114173150},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 17:32:11] ✅ Successfully updated transaction 160 as paid for phone 254798826821
+[2025-11-14 17:32:16] ❌ Failed to connect to MikroTik
+[2025-11-14 17:32:26] ❌ Failed to connect to MikroTik
+[2025-11-14 17:32:38] ❌ Failed to connect to MikroTik
+[2025-11-14 17:37:03] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fdc6-4a2b-a2b0-c52820ff26e08152","CheckoutRequestID":"ws_CO_14112025173656393798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6QMB"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114173702},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 17:37:03] ✅ Successfully updated transaction 169 as paid for phone 254798826821
+[2025-11-14 17:37:04] ✅ Connected to MikroTik successfully
+[2025-11-14 17:37:07] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 17:37:07] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-14 17:37:10] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-14 17:37:10] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-14 17:37:12] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.138
+[2025-11-14 17:49:50] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"14a6-4153-a137-5dcca08f1a7f6349","CheckoutRequestID":"ws_CO_14112025174944104798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6PEB"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114174950},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 17:49:50] ✅ Successfully updated transaction 170 as paid for phone 254798826821
+[2025-11-14 17:49:51] ✅ Connected to MikroTik successfully
+[2025-11-14 17:49:53] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 17:49:53] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-14 17:49:55] ✅ Removed existing user: 254798826821
+[2025-11-14 17:49:57] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-14 17:49:57] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-14 17:49:58] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.127
+[2025-11-14 19:13:15] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d95439","CheckoutRequestID":"ws_CO_14112025191307180798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6W8B"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114191314},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 19:13:15] ✅ Successfully updated transaction 171 as paid for phone 254798826821
+[2025-11-14 19:13:18] ✅ Connected to MikroTik successfully
+[2025-11-14 19:13:21] ❌ Hotspot server 'hotspot1' not found! Using default.
+[2025-11-14 19:13:21] 📋 Available Profiles: hotspot1
+[2025-11-14 19:13:21] ✅ Using profile: 'Testing' on hotspot: 'all'
+[2025-11-14 19:13:25] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"be8b-4a80-a537-1bfffdc1a0d95439","CheckoutRequestID":"ws_CO_14112025191307180798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKEEEA6W8B"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251114191314},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-14 19:13:25] ✅ Successfully updated transaction 156 as paid for phone 254798826821
+[2025-11-14 19:13:27] ✅ Connected to MikroTik successfully
+[2025-11-14 19:13:29] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-14 19:13:29] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-14 19:13:32] ✅ Removed active sessions for: 254798826821
+[2025-11-14 19:13:33] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-14 19:13:34] 📝 User assigned to hotspot: 'default'
+[2025-11-14 19:13:34] 🔄 Fixed user server assignment to 'hotspot1'
+[2025-11-14 19:13:35] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.138
+[2025-11-14 19:13:41] ✅ Removed existing user: 254798826821
+[2025-11-14 19:13:45] ✅ Added user '254798826821' with profile 'Testing' to hotspot 'all'
+[2025-11-14 19:13:45] 📝 User assigned to hotspot: 'default'
+[2025-11-14 19:13:48] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.138
+[2025-11-15 10:29:27] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"b6df-4f78-9778-4b510dce9e90840","CheckoutRequestID":"ws_CO_15112025102920475798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEA8GZ8"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115102926},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 10:29:27] ✅ Successfully updated transaction 172 as paid for phone 254798826821
+[2025-11-15 10:29:29] ✅ Connected to MikroTik successfully
+[2025-11-15 10:29:31] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 10:29:31] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 10:29:35] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 10:29:37] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 10:29:38] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.69
+[2025-11-15 10:29:40] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"b6df-4f78-9778-4b510dce9e90840","CheckoutRequestID":"ws_CO_15112025102920475798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEA8GZ8"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115102926},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 10:29:40] ✅ Successfully updated transaction 155 as paid for phone 254798826821
+[2025-11-15 10:29:41] ✅ Connected to MikroTik successfully
+[2025-11-15 10:29:44] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 10:29:44] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 10:29:46] ✅ Removed existing user: 254798826821
+[2025-11-15 10:29:47] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 10:29:48] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"b6df-4f78-9778-4b510dce9e90840","CheckoutRequestID":"ws_CO_15112025102920475798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEA8GZ8"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115102926},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 10:29:48] ✅ Successfully updated transaction 153 as paid for phone 254798826821
+[2025-11-15 10:29:49] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 10:29:49] ✅ Connected to MikroTik successfully
+[2025-11-15 10:29:50] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.69
+[2025-11-15 10:29:51] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 10:29:51] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 10:29:52] ✅ Removed existing user: 254798826821
+[2025-11-15 10:29:54] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 10:29:55] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 10:29:56] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.138
+[2025-11-15 23:09:28] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"73e1-49e6-af7c-4fd21be052c38178","CheckoutRequestID":"ws_CO_15112025230923262798826821","ResultCode":9999,"ResultDesc":"Error occurred while sending push request."}}}
+[2025-11-15 23:09:28] ❌ Payment failed: Error occurred while sending push request. (Code: 9999)
+[2025-11-15 23:11:11] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"a1d9-440f-8a5e-08cdea85f6206272","CheckoutRequestID":"ws_CO_15112025231104589798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEAB0Q9"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115231111},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 23:11:11] ✅ Successfully updated transaction 174 as paid for phone 254798826821
+[2025-11-15 23:11:14] ✅ Connected to MikroTik successfully
+[2025-11-15 23:11:17] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 23:11:17] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 23:11:21] ✅ Removed existing user: 254798826821
+[2025-11-15 23:11:21] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"a1d9-440f-8a5e-08cdea85f6206272","CheckoutRequestID":"ws_CO_15112025231104589798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEAB0Q9"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115231111},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 23:11:21] ✅ Successfully updated transaction 173 as paid for phone 254798826821
+[2025-11-15 23:11:22] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 23:11:23] ✅ Connected to MikroTik successfully
+[2025-11-15 23:11:25] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.138
+[2025-11-15 23:11:25] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 23:11:25] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 23:11:26] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 23:11:27] ✅ Removed existing user: 254798826821
+[2025-11-15 23:11:28] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 23:11:30] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.69
+[2025-11-15 23:11:31] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 23:11:31] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"a1d9-440f-8a5e-08cdea85f6206272","CheckoutRequestID":"ws_CO_15112025231104589798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEAB0Q9"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115231111},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 23:11:31] ✅ Successfully updated transaction 97 as paid for phone 254798826821
+[2025-11-15 23:11:33] ✅ Connected to MikroTik successfully
+[2025-11-15 23:11:36] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 23:11:36] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 23:11:38] ✅ Removed existing user: 254798826821
+[2025-11-15 23:11:40] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 23:11:43] ✅ Auto-login attempted for '254798826821' from IP 196.201.212.138
+[2025-11-15 23:11:43] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 23:28:16] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"61fa-4a78-a234-c6beaef9e85b916","CheckoutRequestID":"ws_CO_15112025232809297798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEAB5BS"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115232815},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 23:28:16] ✅ Successfully updated transaction 175 as paid for phone 254798826821
+[2025-11-15 23:28:17] ✅ Connected to MikroTik successfully
+[2025-11-15 23:28:19] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 23:28:19] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 23:28:22] ✅ Removed existing user: 254798826821
+[2025-11-15 23:28:26] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"61fa-4a78-a234-c6beaef9e85b916","CheckoutRequestID":"ws_CO_15112025232809297798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEAB5BS"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115232815},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 23:28:26] ✅ Successfully updated transaction 96 as paid for phone 254798826821
+[2025-11-15 23:28:27] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 23:28:27] ⚠️ Could not capture MAC address for 254798826821 (Client IP: 196.201.212.138)
+[2025-11-15 23:28:29] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 23:28:29] ✅ Connected to MikroTik successfully
+[2025-11-15 23:28:31] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 23:28:31] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 23:28:34] ✅ Removed existing user: 254798826821
+[2025-11-15 23:28:36] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"61fa-4a78-a234-c6beaef9e85b916","CheckoutRequestID":"ws_CO_15112025232809297798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEAB5BS"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115232815},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 23:28:36] ✅ Successfully updated transaction 95 as paid for phone 254798826821
+[2025-11-15 23:28:36] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 23:28:36] ⚠️ Could not capture MAC address for 254798826821 (Client IP: 196.201.212.138)
+[2025-11-15 23:28:37] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 23:28:37] ✅ Connected to MikroTik successfully
+[2025-11-15 23:28:40] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 23:28:40] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 23:28:42] ✅ Removed existing user: 254798826821
+[2025-11-15 23:28:44] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 23:28:44] ⚠️ Could not capture MAC address for 254798826821 (Client IP: 196.201.212.138)
+[2025-11-15 23:28:45] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 23:58:46] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"73e1-49e6-af7c-4fd21be052c38607","CheckoutRequestID":"ws_CO_15112025235838982798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEAAZRL"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115235846},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 23:58:46] ✅ Successfully updated transaction 176 as paid for phone 254798826821
+[2025-11-15 23:58:48] ✅ Connected to MikroTik successfully
+[2025-11-15 23:58:49] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 23:58:49] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 23:58:51] ✅ Removed existing user: 254798826821
+[2025-11-15 23:58:54] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 23:58:55] ⚠️ Could not capture MAC address for 254798826821 (Client IP: 196.201.212.69)
+[2025-11-15 23:58:56] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"73e1-49e6-af7c-4fd21be052c38607","CheckoutRequestID":"ws_CO_15112025235838982798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKFEEAAZRL"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251115235846},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-15 23:58:56] ✅ Successfully updated transaction 94 as paid for phone 254798826821
+[2025-11-15 23:58:57] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-15 23:58:58] ✅ Connected to MikroTik successfully
+[2025-11-15 23:59:00] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-15 23:59:00] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-15 23:59:02] ✅ Removed existing user: 254798826821
+[2025-11-15 23:59:04] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-15 23:59:05] ⚠️ Could not capture MAC address for 254798826821 (Client IP: 196.201.212.69)
+[2025-11-15 23:59:05] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-16 00:07:42] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"61fa-4a78-a234-c6beaef9e85b1285","CheckoutRequestID":"ws_CO_16112025000735665798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKGEEAB6ZI"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251116000741},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-16 00:07:42] ✅ Successfully updated transaction 177 as paid for phone 254798826821
+[2025-11-16 00:07:43] ✅ Connected to MikroTik successfully
+[2025-11-16 00:07:44] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-16 00:07:44] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-16 00:07:46] ✅ Removed existing user: 254798826821
+[2025-11-16 00:07:47] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-16 00:07:48] ⚠️ Could not capture MAC address for 254798826821 (Client IP: 196.201.212.127)
+[2025-11-16 00:07:49] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-16 02:37:45] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"73e1-49e6-af7c-4fd21be052c310207","CheckoutRequestID":"ws_CO_16112025023738310798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKGEEAB044"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251116023744},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-16 02:37:45] ✅ Successfully updated transaction 183 as paid for phone 254798826821
+[2025-11-16 02:37:46] ✅ Connected to MikroTik successfully
+[2025-11-16 02:37:48] 📋 Available Profiles: default, 30 DAYS, 14 DAYS, 7 DAYS, 5 DAYS, 2 DAYS, 1 DAY, 12 HOURS, 4 HOURS, 2 HOURS, 30 MINUTES, TESTING
+[2025-11-16 02:37:48] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-16 02:37:50] ✅ Removed existing user: 254798826821
+[2025-11-16 02:37:51] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-16 02:37:52] ⚠️ Could not capture MAC address for 254798826821 (Client IP: 196.201.212.129)
+[2025-11-16 02:37:53] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-18 19:59:05] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"5905-4842-9145-8853944070935279","CheckoutRequestID":"ws_CO_18112025195858412798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAJMHK"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118195905},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 19:59:06] ✅ Successfully updated transaction 184 as paid for phone 254798826821
+[2025-11-18 19:59:07] ✅ Connected to MikroTik successfully
+[2025-11-18 19:59:08] ❌ Hotspot server 'hotspot1' not found! Using default.
+[2025-11-18 19:59:09] 📋 Available Profiles: default, TESTING
+[2025-11-18 19:59:09] ✅ Using profile: 'TESTING' on hotspot: 'all'
+[2025-11-18 19:59:12] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'all'
+[2025-11-18 19:59:13] ⚠️ Could not capture MAC address for 254798826821 (Client IP: 196.201.212.129)
+[2025-11-18 19:59:13] 📝 User assigned to hotspot: 'default'
+[2025-11-18 20:04:47] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"c742-474c-b56f-0858c0495d8187","CheckoutRequestID":"ws_CO_18112025200421379798826821","ResultCode":1037,"ResultDesc":"No response from user."}}}
+[2025-11-18 20:04:47] ❌ Payment failed: No response from user. (Code: 1037)
+[2025-11-18 20:04:51] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"c742-474c-b56f-0858c0495d8188","CheckoutRequestID":"ws_CO_18112025200439168702479326","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIE1APAJQ"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118200450},{"Name":"PhoneNumber","Value":254702479326}]}}}}
+[2025-11-18 20:04:51] ✅ Successfully updated transaction 186 as paid for phone 254702479326
+[2025-11-18 20:04:59] ✅ Connected to MikroTik successfully
+[2025-11-18 20:05:01] 📋 Available Profiles: default, TESTING
+[2025-11-18 20:05:01] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 20:05:04] ✅ Added user '254702479326' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 20:05:05] ⚠️ Could not capture MAC address for 254702479326 (Client IP: 196.201.212.129)
+[2025-11-18 20:05:06] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-18 20:39:37] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fa63-4a29-98df-b8b046a0c61a7634","CheckoutRequestID":"ws_CO_18112025203930735798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAJWMW"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118203936},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 20:39:37] ✅ Successfully updated transaction 187 as paid for phone 254798826821
+[2025-11-18 20:39:39] ✅ Connected to MikroTik successfully
+[2025-11-18 20:39:41] 📋 Available Profiles: default, TESTING
+[2025-11-18 20:39:41] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 20:39:43] ✅ Removed existing user: 254798826821
+[2025-11-18 20:39:45] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 20:39:46] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-18 21:18:59] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"1238-4295-9b16-888c201c054f5099","CheckoutRequestID":"ws_CO_18112025211852294798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK03W"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118211858},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 21:18:59] ✅ Successfully updated transaction 188 as paid for phone 254798826821
+[2025-11-18 21:19:00] ✅ Connected to MikroTik successfully
+[2025-11-18 21:19:02] 📋 Available Profiles: default, TESTING
+[2025-11-18 21:19:02] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 21:19:03] ✅ Removed existing user: 254798826821
+[2025-11-18 21:19:04] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 21:19:05] 📝 User assigned to hotspot: 'hotspot1'
+[2025-11-18 21:35:19] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"1238-4295-9b16-888c201c054f5247","CheckoutRequestID":"ws_CO_18112025213512568798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK3X8"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118213518},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 21:35:19] ✅ Successfully updated transaction 189 as paid for phone 254798826821
+[2025-11-18 21:35:22] ✅ Connected to MikroTik successfully
+[2025-11-18 21:35:23] 📋 Available Profiles: default, TESTING
+[2025-11-18 21:35:23] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 21:35:28] ✅ Removed existing user: 254798826821
+[2025-11-18 21:35:33] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 21:35:33] ❌ User '254798826821' not found in MikroTik after creation!
+[2025-11-18 21:57:45] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"c742-474c-b56f-0858c0495d811302","CheckoutRequestID":"ws_CO_18112025215737671798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK2W2"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118215744},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 21:57:45] ✅ Successfully updated transaction 190 as paid for phone 254798826821
+[2025-11-18 21:57:45] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 21:58:17] ❌ Failed to connect to MikroTik
+[2025-11-18 21:58:25] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"1238-4295-9b16-888c201c054f5499","CheckoutRequestID":"ws_CO_18112025215817822798826821","ResultCode":17,"ResultDesc":"Rule limited."}}}
+[2025-11-18 21:58:25] ❌ Payment failed: Rule limited. (Code: 17)
+[2025-11-18 21:59:38] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"1238-4295-9b16-888c201c054f5516","CheckoutRequestID":"ws_CO_18112025215931932798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK2WP"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118215937},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 21:59:38] ✅ Successfully updated transaction 192 as paid for phone 254798826821
+[2025-11-18 21:59:38] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 22:00:05] ✅ Connected to MikroTik successfully
+[2025-11-18 22:00:06] 📡 Found 1 hotspot servers
+[2025-11-18 22:00:06]   - Hotspot: hotspot1
+[2025-11-18 22:00:06] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 22:00:07] 📋 Available Profiles: default, TESTING
+[2025-11-18 22:00:07] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 22:00:07] 🗑️ Checking for existing user: 254798826821
+[2025-11-18 22:00:08] 📊 Found 1 existing users
+[2025-11-18 22:00:11] ✅ Removed existing user: 254798826821
+[2025-11-18 22:00:14] 📊 Found 0 active sessions
+[2025-11-18 22:00:14] 👤 Creating user: 254798826821 with password: TKIEEAK2WP
+[2025-11-18 22:00:16] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 22:00:19] ⏳ Waited 3 seconds before verification...
+[2025-11-18 22:00:19] 🔍 Starting verification for user: 254798826821
+[2025-11-18 22:00:19] 📋 Filter verification result: 1 users found
+[2025-11-18 22:00:19] ✅ User verification SUCCESS - Assigned to hotspot: 'default'
+[2025-11-18 22:00:19] 📝 User details: null
+[2025-11-18 22:00:19] 🔌 Disconnected from MikroTik
+[2025-11-18 22:11:57] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fa63-4a29-98df-b8b046a0c61a8720","CheckoutRequestID":"ws_CO_18112025221149620798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAKA28"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118221157},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 22:11:57] ✅ Successfully updated transaction 193 as paid for phone 254798826821
+[2025-11-18 22:11:57] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 22:11:59] ✅ Connected to MikroTik successfully
+[2025-11-18 22:12:00] 📡 Found 1 hotspot servers
+[2025-11-18 22:12:00]   - Hotspot: hotspot1
+[2025-11-18 22:12:00] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 22:12:01] 📋 Available Profiles: default, TESTING
+[2025-11-18 22:12:01] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 22:12:01] 🗑️ Checking for existing user: 254798826821
+[2025-11-18 22:12:04] 📊 Found 0 existing users
+[2025-11-18 22:12:04] 📊 Found 0 active sessions
+[2025-11-18 22:12:04] 👤 Creating user: 254798826821 with password: TKIEEAKA28
+[2025-11-18 22:12:05] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 22:12:08] ⏳ Waited 3 seconds before verification...
+[2025-11-18 22:12:08] 🔍 Starting verification for user: 254798826821
+[2025-11-18 22:12:09] 📋 Filter verification result: 0 users found
+[2025-11-18 22:12:09] ⚠️ Filter verification failed, trying full list...
+[2025-11-18 22:12:10] 📊 Total users in system: 2
+[2025-11-18 22:12:10] ❌ User '254798826821' not found in any verification method
+[2025-11-18 22:12:12] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-18 22:12:12] 🔄 Third attempt result: 0 users found
+[2025-11-18 22:12:12] 🔌 Disconnected from MikroTik
+[2025-11-18 22:19:40] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fa63-4a29-98df-b8b046a0c61a8978","CheckoutRequestID":"ws_CO_18112025221933604798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK5WF"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118221940},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 22:19:40] ✅ Successfully updated transaction 194 as paid for phone 254798826821
+[2025-11-18 22:19:40] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 22:19:44] ✅ Connected to MikroTik successfully
+[2025-11-18 22:19:45] 📡 Found 1 hotspot servers
+[2025-11-18 22:19:45]   - Hotspot: hotspot1
+[2025-11-18 22:19:45] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 22:19:48] 📋 Available Profiles: default, TESTING
+[2025-11-18 22:19:48] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 22:19:48] 🗑️ Checking for existing user: 254798826821
+[2025-11-18 22:19:48] 📊 Found 0 existing users
+[2025-11-18 22:19:50] 📊 Found 0 active sessions
+[2025-11-18 22:19:50] 👤 Creating user: 254798826821 with password: TKIEEAK5WF
+[2025-11-18 22:19:51] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 22:19:54] ⏳ Waited 3 seconds before verification...
+[2025-11-18 22:19:54] 🔍 Starting verification for user: 254798826821
+[2025-11-18 22:19:55] 📋 Filter verification result: 0 users found
+[2025-11-18 22:19:55] ⚠️ Filter verification failed, trying full list...
+[2025-11-18 22:19:56] 📊 Total users in system: 2
+[2025-11-18 22:19:56] ❌ User '254798826821' not found in any verification method
+[2025-11-18 22:19:58] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-18 22:20:00] 🔄 Third attempt result: 0 users found
+[2025-11-18 22:20:00] 🔌 Disconnected from MikroTik
+[2025-11-18 22:31:37] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fa63-4a29-98df-b8b046a0c61a9097","CheckoutRequestID":"ws_CO_18112025223127262798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK1UD"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118223136},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 22:31:37] ✅ Successfully updated transaction 195 as paid for phone 254798826821
+[2025-11-18 22:31:37] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 22:31:46] ✅ Connected to MikroTik successfully
+[2025-11-18 22:31:48] 📡 Found 1 hotspot servers
+[2025-11-18 22:31:48]   - Hotspot: hotspot1
+[2025-11-18 22:31:48] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 22:31:49] 📋 Available Profiles: default, TESTING
+[2025-11-18 22:31:49] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 22:31:49] 🗑️ Checking for existing user: 254798826821
+[2025-11-18 22:31:51] 📊 Found 0 existing users
+[2025-11-18 22:31:51] 📊 Found 0 active sessions
+[2025-11-18 22:31:51] 👤 Creating user: 254798826821 with password: TKIEEAK1UD
+[2025-11-18 22:31:52] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 22:31:55] ⏳ Waited 3 seconds before verification...
+[2025-11-18 22:31:55] 🔍 Starting verification for user: 254798826821
+[2025-11-18 22:31:56] 📋 Filter verification result: 0 users found
+[2025-11-18 22:31:56] ⚠️ Filter verification failed, trying full list...
+[2025-11-18 22:31:58] 📊 Total users in system: 2
+[2025-11-18 22:31:58] ❌ User '254798826821' not found in any verification method
+[2025-11-18 22:32:00] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-18 22:32:00] 🔄 Third attempt result: 0 users found
+[2025-11-18 22:32:00] 🔌 Disconnected from MikroTik
+[2025-11-18 22:47:10] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"1238-4295-9b16-888c201c054f6337","CheckoutRequestID":"ws_CO_18112025224703710798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK3CK"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118224709},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 22:47:10] ✅ Successfully updated transaction 196 as paid for phone 254798826821
+[2025-11-18 22:47:10] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 22:47:11] ✅ Connected to MikroTik successfully
+[2025-11-18 22:47:12] 📡 Found 1 hotspot servers
+[2025-11-18 22:47:12]   - Hotspot: hotspot1
+[2025-11-18 22:47:12] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 22:47:13] 📋 Available Profiles: default, TESTING
+[2025-11-18 22:47:13] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 22:47:13] 🗑️ Checking for existing user: 254798826821
+[2025-11-18 22:47:13] 📊 Found 0 existing users
+[2025-11-18 22:47:14] 📊 Found 0 active sessions
+[2025-11-18 22:47:14] 👤 Creating user: 254798826821 with password: TKIEEAK3CK
+[2025-11-18 22:47:14] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 22:47:17] ⏳ Waited 3 seconds before verification...
+[2025-11-18 22:47:17] 🔍 Starting verification for user: 254798826821
+[2025-11-18 22:47:18] 📋 Filter verification result: 0 users found
+[2025-11-18 22:47:18] ⚠️ Filter verification failed, trying full list...
+[2025-11-18 22:47:20] 📊 Total users in system: 2
+[2025-11-18 22:47:20] ❌ User '254798826821' not found in any verification method
+[2025-11-18 22:47:22] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-18 22:47:23] 🔄 Third attempt result: 0 users found
+[2025-11-18 22:47:23] 🔌 Disconnected from MikroTik
+[2025-11-18 23:04:11] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fa63-4a29-98df-b8b046a0c61a9459","CheckoutRequestID":"ws_CO_18112025230404702798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK92H"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118230410},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 23:04:11] ✅ Successfully updated transaction 197 as paid for phone 254798826821
+[2025-11-18 23:04:11] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 23:04:12] ✅ Connected to MikroTik successfully
+[2025-11-18 23:04:13] 📡 Found 1 hotspot servers
+[2025-11-18 23:04:13]   - Hotspot: hotspot1
+[2025-11-18 23:04:13] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 23:04:14] 📋 Available Profiles: default, TESTING
+[2025-11-18 23:04:14] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 23:04:14] 🗑️ Checking for existing user: 254798826821
+[2025-11-18 23:04:15] 📊 Found 0 existing users
+[2025-11-18 23:04:18] 📊 Found 0 active sessions
+[2025-11-18 23:04:18] 👤 Creating user: 254798826821 with password: TKIEEAK92H
+[2025-11-18 23:04:20] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 23:04:23] ⏳ Waited 3 seconds before verification...
+[2025-11-18 23:04:23] 🔍 Starting verification for user: 254798826821
+[2025-11-18 23:04:24] 📋 Filter verification result: 0 users found
+[2025-11-18 23:04:24] ⚠️ Filter verification failed, trying full list...
+[2025-11-18 23:04:25] 📊 Total users in system: 2
+[2025-11-18 23:04:25] ❌ User '254798826821' not found in any verification method
+[2025-11-18 23:04:27] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-18 23:04:29] 🔄 Third attempt result: 0 users found
+[2025-11-18 23:04:29] 🔌 Disconnected from MikroTik
+[2025-11-18 23:07:38] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"5905-4842-9145-8853944070937618","CheckoutRequestID":"ws_CO_18112025230730347702479326","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIE1APNSG"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118230738},{"Name":"PhoneNumber","Value":254702479326}]}}}}
+[2025-11-18 23:07:38] ✅ Successfully updated transaction 198 as paid for phone 254702479326
+[2025-11-18 23:07:38] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 23:07:41] ✅ Connected to MikroTik successfully
+[2025-11-18 23:07:42] 📡 Found 1 hotspot servers
+[2025-11-18 23:07:42]   - Hotspot: hotspot1
+[2025-11-18 23:07:42] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 23:07:44] 📋 Available Profiles: default, TESTING
+[2025-11-18 23:07:44] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 23:07:44] 🗑️ Checking for existing user: 254702479326
+[2025-11-18 23:07:45] 📊 Found 1 existing users
+[2025-11-18 23:07:46] ✅ Removed existing user: 254702479326
+[2025-11-18 23:07:47] 📊 Found 0 active sessions
+[2025-11-18 23:07:47] 👤 Creating user: 254702479326 with password: TKIE1APNSG
+[2025-11-18 23:07:48] ✅ Added user '254702479326' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 23:07:51] ⏳ Waited 3 seconds before verification...
+[2025-11-18 23:07:51] 🔍 Starting verification for user: 254702479326
+[2025-11-18 23:07:52] 📋 Filter verification result: 0 users found
+[2025-11-18 23:07:52] ⚠️ Filter verification failed, trying full list...
+[2025-11-18 23:07:55] 📊 Total users in system: 1
+[2025-11-18 23:07:55] ❌ User '254702479326' not found in any verification method
+[2025-11-18 23:07:57] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-18 23:07:57] 🔄 Third attempt result: 0 users found
+[2025-11-18 23:07:57] 🔌 Disconnected from MikroTik
+[2025-11-18 23:13:10] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"c742-474c-b56f-0858c0495d812457","CheckoutRequestID":"ws_CO_18112025231303560798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK4RX"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118231309},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 23:13:10] ✅ Successfully updated transaction 199 as paid for phone 254798826821
+[2025-11-18 23:13:10] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 23:13:12] ✅ Connected to MikroTik successfully
+[2025-11-18 23:13:13] 📡 Found 1 hotspot servers
+[2025-11-18 23:13:13]   - Hotspot: hotspot1
+[2025-11-18 23:13:13] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 23:13:13] 📋 Available Profiles: default, TESTING
+[2025-11-18 23:13:13] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 23:13:13] 🗑️ Checking for existing user: 254798826821
+[2025-11-18 23:13:14] 📊 Found 0 existing users
+[2025-11-18 23:13:16] 📊 Found 0 active sessions
+[2025-11-18 23:13:16] 👤 Creating user: 254798826821 with password: TKIEEAK4RX
+[2025-11-18 23:13:17] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 23:13:20] ⏳ Waited 3 seconds before verification...
+[2025-11-18 23:13:20] 🔍 Starting verification for user: 254798826821
+[2025-11-18 23:13:21] 📋 Filter verification result: 0 users found
+[2025-11-18 23:13:21] ⚠️ Filter verification failed, trying full list...
+[2025-11-18 23:13:24] 📊 Total users in system: 0
+[2025-11-18 23:13:24] ❌ User '254798826821' not found in any verification method
+[2025-11-18 23:13:26] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-18 23:13:26] 🔄 Third attempt result: 1 users found
+[2025-11-18 23:13:26] 🔌 Disconnected from MikroTik
+[2025-11-18 23:14:58] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"1238-4295-9b16-888c201c054f6664","CheckoutRequestID":"ws_CO_18112025231452346798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKIEEAK4SA"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251118231457},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-18 23:14:58] ✅ Successfully updated transaction 200 as paid for phone 254798826821
+[2025-11-18 23:14:58] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-18 23:14:59] ✅ Connected to MikroTik successfully
+[2025-11-18 23:15:01] 📡 Found 1 hotspot servers
+[2025-11-18 23:15:01]   - Hotspot: hotspot1
+[2025-11-18 23:15:01] ✅ Hotspot server 'hotspot1' found
+[2025-11-18 23:15:02] 📋 Available Profiles: default, TESTING
+[2025-11-18 23:15:02] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-18 23:15:02] 🗑️ Checking for existing user: 254798826821
+[2025-11-18 23:15:02] 📊 Found 0 existing users
+[2025-11-18 23:15:03] 📊 Found 0 active sessions
+[2025-11-18 23:15:03] 👤 Creating user: 254798826821 with password: TKIEEAK4SA
+[2025-11-18 23:15:04] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-18 23:15:07] ⏳ Waited 3 seconds before verification...
+[2025-11-18 23:15:07] 🔍 Starting verification for user: 254798826821
+[2025-11-18 23:15:08] 📋 Filter verification result: 0 users found
+[2025-11-18 23:15:08] ⚠️ Filter verification failed, trying full list...
+[2025-11-18 23:15:10] 📊 Total users in system: 1
+[2025-11-18 23:15:10] ❌ User '254798826821' not found in any verification method
+[2025-11-18 23:15:12] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-18 23:15:12] 🔄 Third attempt result: 0 users found
+[2025-11-18 23:15:12] 🔌 Disconnected from MikroTik
+[2025-11-19 03:02:00] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"fa63-4a29-98df-b8b046a0c61a11590","CheckoutRequestID":"ws_CO_19112025030152808798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKJEEAKEGR"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251119030159},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-19 03:02:00] ✅ Successfully updated transaction 201 as paid for phone 254798826821
+[2025-11-19 03:02:00] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-19 03:02:02] ✅ Connected to MikroTik successfully
+[2025-11-19 03:02:03] 📡 Found 1 hotspot servers
+[2025-11-19 03:02:03]   - Hotspot: hotspot1
+[2025-11-19 03:02:03] ✅ Hotspot server 'hotspot1' found
+[2025-11-19 03:02:04] 📋 Available Profiles: default, TESTING
+[2025-11-19 03:02:04] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-19 03:02:04] 🗑️ Checking for existing user: 254798826821
+[2025-11-19 03:02:04] 📊 Found 0 existing users
+[2025-11-19 03:02:05] 📊 Found 0 active sessions
+[2025-11-19 03:02:05] 👤 Creating user: 254798826821 with password: TKJEEAKEGR
+[2025-11-19 03:02:05] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-19 03:02:08] ⏳ Waited 3 seconds before verification...
+[2025-11-19 03:02:08] 🔍 Starting verification for user: 254798826821
+[2025-11-19 03:02:09] 📋 Filter verification result: 0 users found
+[2025-11-19 03:02:09] ⚠️ Filter verification failed, trying full list...
+[2025-11-19 03:02:09] 📊 Total users in system: 1
+[2025-11-19 03:02:09] ❌ User '254798826821' not found in any verification method
+[2025-11-19 03:02:11] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-19 03:02:13] 🔄 Third attempt result: 0 users found
+[2025-11-19 03:02:13] 🔌 Disconnected from MikroTik
+[2025-11-19 03:12:31] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"1238-4295-9b16-888c201c054f8817","CheckoutRequestID":"ws_CO_19112025031224551798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKJEEAK9JS"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251119031230},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-19 03:12:31] ✅ Successfully updated transaction 202 as paid for phone 254798826821
+[2025-11-19 03:12:31] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-19 03:12:31] ✅ Connected to MikroTik successfully
+[2025-11-19 03:12:32] 📡 Found 1 hotspot servers
+[2025-11-19 03:12:32]   - Hotspot: hotspot1
+[2025-11-19 03:12:32] ✅ Hotspot server 'hotspot1' found
+[2025-11-19 03:12:33] 📋 Available Profiles: default, TESTING
+[2025-11-19 03:12:33] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-19 03:12:33] 🗑️ Checking for existing user: 254798826821
+[2025-11-19 03:12:33] 📊 Found 0 existing users
+[2025-11-19 03:12:34] 📊 Found 0 active sessions
+[2025-11-19 03:12:34] 👤 Creating user: 254798826821 with password: TKJEEAK9JS
+[2025-11-19 03:12:34] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-19 03:12:37] ⏳ Waited 3 seconds before verification...
+[2025-11-19 03:12:37] 🔍 Starting verification for user: 254798826821
+[2025-11-19 03:12:38] 📋 Filter verification result: 0 users found
+[2025-11-19 03:12:38] ⚠️ Filter verification failed, trying full list...
+[2025-11-19 03:12:39] 📊 Total users in system: 1
+[2025-11-19 03:12:39] ❌ User '254798826821' not found in any verification method
+[2025-11-19 03:12:41] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-19 03:12:41] 🔄 Third attempt result: 0 users found
+[2025-11-19 03:12:41] 🔌 Disconnected from MikroTik
+[2025-11-20 13:54:19] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"8c9d-4530-905a-aac5b1fe5f4e424","CheckoutRequestID":"ws_CO_20112025135411667798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKEEAOS0V"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120135417},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-20 13:54:19] ✅ Successfully updated transaction 203 as paid for phone 254798826821
+[2025-11-20 13:54:19] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 13:54:21] ✅ Connected to MikroTik successfully
+[2025-11-20 13:54:22] 📡 Found 1 hotspot servers
+[2025-11-20 13:54:22]   - Hotspot: hotspot1
+[2025-11-20 13:54:22] ✅ Hotspot server 'hotspot1' found
+[2025-11-20 13:54:23] 📋 Available Profiles: default, TESTING
+[2025-11-20 13:54:23] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-20 13:54:23] 🗑️ Checking for existing user: 254798826821
+[2025-11-20 13:54:23] 📊 Found 0 existing users
+[2025-11-20 13:54:24] 📊 Found 0 active sessions
+[2025-11-20 13:54:24] 👤 Creating user: 254798826821 with password: TKKEEAOS0V
+[2025-11-20 13:54:24] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-20 13:54:27] ⏳ Waited 3 seconds before verification...
+[2025-11-20 13:54:27] 🔍 Starting verification for user: 254798826821
+[2025-11-20 13:54:28] 📋 Filter verification result: 0 users found
+[2025-11-20 13:54:28] ⚠️ Filter verification failed, trying full list...
+[2025-11-20 13:54:28] 📊 Total users in system: 1
+[2025-11-20 13:54:28] ❌ User '254798826821' not found in any verification method
+[2025-11-20 13:54:30] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-20 13:54:31] 🔄 Third attempt result: 0 users found
+[2025-11-20 13:54:31] 🔌 Disconnected from MikroTik
+[2025-11-20 14:20:46] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"63d5-42c3-9c05-cc7c2235c8c29501","CheckoutRequestID":"ws_CO_20112025142039719798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKEEAOSFI"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120142045},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-20 14:20:46] ✅ Successfully updated transaction 204 as paid for phone 254798826821
+[2025-11-20 14:20:46] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 14:20:47] ✅ Connected to MikroTik successfully
+[2025-11-20 14:20:48] 📡 Found 1 hotspot servers
+[2025-11-20 14:20:48]   - Hotspot: hotspot1
+[2025-11-20 14:20:48] ✅ Hotspot server 'hotspot1' found
+[2025-11-20 14:20:48] 📋 Available Profiles: default, TESTING
+[2025-11-20 14:20:48] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-20 14:20:48] 🗑️ Checking for existing user: 254798826821
+[2025-11-20 14:20:49] 📊 Found 0 existing users
+[2025-11-20 14:20:49] 📊 Found 0 active sessions
+[2025-11-20 14:20:49] 👤 Creating user: 254798826821 with password: TKKEEAOSFI
+[2025-11-20 14:20:50] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-20 14:20:53] ⏳ Waited 3 seconds before verification...
+[2025-11-20 14:20:53] 🔍 Starting verification for user: 254798826821
+[2025-11-20 14:20:53] 📋 Filter verification result: 0 users found
+[2025-11-20 14:20:53] ⚠️ Filter verification failed, trying full list...
+[2025-11-20 14:20:54] 📊 Total users in system: 1
+[2025-11-20 14:20:54] ❌ User '254798826821' not found in any verification method
+[2025-11-20 14:20:56] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-20 14:20:56] 🔄 Third attempt result: 0 users found
+[2025-11-20 14:20:56] 🔌 Disconnected from MikroTik
+[2025-11-20 14:53:35] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"6efb-49b4-a783-bbbc34f683ee14075","CheckoutRequestID":"ws_CO_20112025145329139798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKEEAOWJY"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120145334},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-20 14:53:35] ✅ Successfully updated transaction 205 as paid for phone 254798826821
+[2025-11-20 14:53:35] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 14:53:36] ✅ Connected to MikroTik successfully
+[2025-11-20 14:53:37] 📡 Found 1 hotspot servers
+[2025-11-20 14:53:37]   - Hotspot: hotspot1
+[2025-11-20 14:53:37] ✅ Hotspot server 'hotspot1' found
+[2025-11-20 14:53:38] 📋 Available Profiles: default, TESTING
+[2025-11-20 14:53:38] ✅ Using profile: 'TESTING' on hotspot: 'hotspot1'
+[2025-11-20 14:53:38] 🗑️ Checking for existing user: 254798826821
+[2025-11-20 14:53:39] 📊 Found 0 existing users
+[2025-11-20 14:53:39] 📊 Found 0 active sessions
+[2025-11-20 14:53:39] 👤 Creating user: 254798826821 with password: TKKEEAOWJY
+[2025-11-20 14:53:40] ✅ Added user '254798826821' with profile 'TESTING' to hotspot 'hotspot1'
+[2025-11-20 14:53:43] ⏳ Waited 3 seconds before verification...
+[2025-11-20 14:53:43] 🔍 Starting verification for user: 254798826821
+[2025-11-20 14:53:43] 📋 Filter verification result: 0 users found
+[2025-11-20 14:53:43] ⚠️ Filter verification failed, trying full list...
+[2025-11-20 14:53:44] 📊 Total users in system: 1
+[2025-11-20 14:53:44] ❌ User '254798826821' not found in any verification method
+[2025-11-20 14:53:46] ⏳ Waiting 2 more seconds and retrying...
+[2025-11-20 14:53:47] 🔄 Third attempt result: 0 users found
+[2025-11-20 14:53:47] 🔌 Disconnected from MikroTik
+[2025-11-20 15:06:35] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"6efb-49b4-a783-bbbc34f683ee14193","CheckoutRequestID":"ws_CO_20112025150628914798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKEEAOZPH"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120150634},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-20 15:06:35] ✅ Successfully updated transaction 206 as paid for phone 254798826821
+[2025-11-20 15:06:35] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 15:06:35] ✅ Connected to MikroTik successfully
+[2025-11-20 15:06:35] 🗑️ Removing existing user: 254798826821
+[2025-11-20 15:06:36] ✅ Removed 0 existing users
+[2025-11-20 15:06:36] 👤 Creating user: 254798826821 with password: TKKEEAOZPH
+[2025-11-20 15:06:37] ✅ User add command executed
+[2025-11-20 15:06:40] 🔍 Verification: Found 1 users
+[2025-11-20 15:06:40] 🎉 USER CREATION SUCCESS!
+[2025-11-20 15:06:40] 📋 User Details - Name: 254798826821 | Profile: TESTING | Server: hotspot1
+[2025-11-20 15:06:40] 🔌 Disconnected from MikroTik
+[2025-11-20 15:27:46] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"63d5-42c3-9c05-cc7c2235c8c210053","CheckoutRequestID":"ws_CO_20112025152739269798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKEEAOVLU"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120152745},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-20 15:27:46] ✅ Successfully updated transaction 207 as paid for phone 254798826821
+[2025-11-20 15:27:46] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 15:27:48] ✅ Connected to MikroTik successfully
+[2025-11-20 15:27:48] 🗑️ Removing existing user: 254798826821
+[2025-11-20 15:27:48] ✅ Removed 0 existing users
+[2025-11-20 15:27:48] 👤 Creating user: 254798826821 with password: TKKEEAOVLU
+[2025-11-20 15:27:49] ✅ User add command executed
+[2025-11-20 15:27:51] 🔍 Verification: Found 1 users
+[2025-11-20 15:27:51] 🎉 USER CREATION SUCCESS!
+[2025-11-20 15:27:51] 📋 User Details - Name: 254798826821 | Profile: TESTING | Server: hotspot1
+[2025-11-20 15:27:51] 🔌 Disconnected from MikroTik
+[2025-11-20 16:44:34] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"8c9d-4530-905a-aac5b1fe5f4e2051","CheckoutRequestID":"ws_CO_20112025164433460759960249","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}
+[2025-11-20 16:44:34] ❌ Payment failed: DS timeout user cannot be reached. (Code: 1037)
+[2025-11-20 16:44:41] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"63d5-42c3-9c05-cc7c2235c8c210963","CheckoutRequestID":"ws_CO_20112025164432253759960249","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKNWAPHJA"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120164440},{"Name":"PhoneNumber","Value":254759960249}]}}}}
+[2025-11-20 16:44:41] ✅ Successfully updated transaction 209 as paid for phone 254759960249
+[2025-11-20 16:44:41] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 16:44:44] ✅ Connected to MikroTik successfully
+[2025-11-20 16:44:44] 🗑️ Removing existing user: 254759960249
+[2025-11-20 16:44:44] ✅ Removed 0 existing users
+[2025-11-20 16:44:44] 👤 Creating user: 254759960249 with password: TKKNWAPHJA
+[2025-11-20 16:44:45] ✅ User add command executed
+[2025-11-20 16:44:48] 🔍 Verification: Found 1 users
+[2025-11-20 16:44:48] 🎉 USER CREATION SUCCESS!
+[2025-11-20 16:44:48] 📋 User Details - Name: 254759960249 | Profile: TESTING | Server: hotspot1
+[2025-11-20 16:44:48] 🔌 Disconnected from MikroTik
+[2025-11-20 16:45:24] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"817e-4506-982d-908095f0d03b18208","CheckoutRequestID":"ws_CO_20112025164517058759215592","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKILAO7C3"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120164523},{"Name":"PhoneNumber","Value":254759215592}]}}}}
+[2025-11-20 16:45:24] ✅ Successfully updated transaction 210 as paid for phone 254759215592
+[2025-11-20 16:45:24] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 16:45:25] ✅ Connected to MikroTik successfully
+[2025-11-20 16:45:25] 🗑️ Removing existing user: 254759215592
+[2025-11-20 16:45:26] ✅ Removed 0 existing users
+[2025-11-20 16:45:26] 👤 Creating user: 254759215592 with password: TKKILAO7C3
+[2025-11-20 16:45:26] ✅ User add command executed
+[2025-11-20 16:45:29] 🔍 Verification: Found 1 users
+[2025-11-20 16:45:29] 🎉 USER CREATION SUCCESS!
+[2025-11-20 16:45:29] 📋 User Details - Name: 254759215592 | Profile: TESTING | Server: hotspot1
+[2025-11-20 16:45:29] 🔌 Disconnected from MikroTik
+[2025-11-20 16:46:53] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"8c9d-4530-905a-aac5b1fe5f4e2072","CheckoutRequestID":"ws_CO_20112025164652346759215592","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}
+[2025-11-20 16:46:53] ❌ Payment failed: DS timeout user cannot be reached. (Code: 1037)
+[2025-11-20 16:46:56] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"63d5-42c3-9c05-cc7c2235c8c210982","CheckoutRequestID":"ws_CO_20112025164650836759215592","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKILAO32F"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120164655},{"Name":"PhoneNumber","Value":254759215592}]}}}}
+[2025-11-20 16:46:56] ✅ Successfully updated transaction 212 as paid for phone 254759215592
+[2025-11-20 16:46:56] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 16:46:57] ✅ Connected to MikroTik successfully
+[2025-11-20 16:46:57] 🗑️ Removing existing user: 254759215592
+[2025-11-20 16:47:00] ✅ Removed 1 existing users
+[2025-11-20 16:47:00] 👤 Creating user: 254759215592 with password: TKKILAO32F
+[2025-11-20 16:47:00] ✅ User add command executed
+[2025-11-20 16:47:03] 🔍 Verification: Found 1 users
+[2025-11-20 16:47:03] 🎉 USER CREATION SUCCESS!
+[2025-11-20 16:47:03] 📋 User Details - Name: 254759215592 | Profile: TESTING | Server: hotspot1
+[2025-11-20 16:47:03] 🔌 Disconnected from MikroTik
+[2025-11-20 16:48:06] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"6efb-49b4-a783-bbbc34f683ee15318","CheckoutRequestID":"ws_CO_20112025164759970798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKEEAP4NH"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120164806},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-20 16:48:06] ✅ Successfully updated transaction 213 as paid for phone 254798826821
+[2025-11-20 16:48:06] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 16:48:07] ✅ Connected to MikroTik successfully
+[2025-11-20 16:48:07] 🗑️ Removing existing user: 254798826821
+[2025-11-20 16:48:08] ✅ Removed 0 existing users
+[2025-11-20 16:48:08] 👤 Creating user: 254798826821 with password: TKKEEAP4NH
+[2025-11-20 16:48:09] ✅ User add command executed
+[2025-11-20 16:48:11] 🔍 Verification: Found 1 users
+[2025-11-20 16:48:11] 🎉 USER CREATION SUCCESS!
+[2025-11-20 16:48:11] 📋 User Details - Name: 254798826821 | Profile: TESTING | Server: hotspot1
+[2025-11-20 16:48:11] 🔌 Disconnected from MikroTik
+[2025-11-20 16:50:15] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"63d5-42c3-9c05-cc7c2235c8c211023","CheckoutRequestID":"ws_CO_20112025164949718798826821","ResultCode":1037,"ResultDesc":"No response from user."}}}
+[2025-11-20 16:50:15] ❌ Payment failed: No response from user. (Code: 1037)
+[2025-11-20 16:50:16] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"8c9d-4530-905a-aac5b1fe5f4e2114","CheckoutRequestID":"ws_CO_20112025165015738759215592","ResultCode":1037,"ResultDesc":"DS timeout user cannot be reached."}}}
+[2025-11-20 16:50:16] ❌ Payment failed: DS timeout user cannot be reached. (Code: 1037)
+[2025-11-20 16:51:27] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"8c9d-4530-905a-aac5b1fe5f4e2125","CheckoutRequestID":"ws_CO_20112025165122052759960249","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKNWAPK23"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120165127},{"Name":"PhoneNumber","Value":254759960249}]}}}}
+[2025-11-20 16:51:28] ✅ Successfully updated transaction 218 as paid for phone 254759960249
+[2025-11-20 16:51:28] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 16:51:28] ✅ Connected to MikroTik successfully
+[2025-11-20 16:51:28] 🗑️ Removing existing user: 254759960249
+[2025-11-20 16:51:29] ✅ Removed 0 existing users
+[2025-11-20 16:51:29] 👤 Creating user: 254759960249 with password: TKKNWAPK23
+[2025-11-20 16:51:29] ✅ User add command executed
+[2025-11-20 16:51:32] 🔍 Verification: Found 1 users
+[2025-11-20 16:51:32] 🎉 USER CREATION SUCCESS!
+[2025-11-20 16:51:32] 📋 User Details - Name: 254759960249 | Profile: TESTING | Server: hotspot1
+[2025-11-20 16:51:32] 🔌 Disconnected from MikroTik
+[2025-11-20 16:52:16] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"8c9d-4530-905a-aac5b1fe5f4e2132","CheckoutRequestID":"ws_CO_20112025165209805759215592","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKILAO4MW"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120165215},{"Name":"PhoneNumber","Value":254759215592}]}}}}
+[2025-11-20 16:52:16] ✅ Successfully updated transaction 219 as paid for phone 254759215592
+[2025-11-20 16:52:16] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 16:52:17] ✅ Connected to MikroTik successfully
+[2025-11-20 16:52:17] 🗑️ Removing existing user: 254759215592
+[2025-11-20 16:52:18] ✅ Removed 0 existing users
+[2025-11-20 16:52:18] 👤 Creating user: 254759215592 with password: TKKILAO4MW
+[2025-11-20 16:52:18] ✅ User add command executed
+[2025-11-20 16:52:21] 🔍 Verification: Found 1 users
+[2025-11-20 16:52:21] 🎉 USER CREATION SUCCESS!
+[2025-11-20 16:52:21] 📋 User Details - Name: 254759215592 | Profile: TESTING | Server: hotspot1
+[2025-11-20 16:52:21] 🔌 Disconnected from MikroTik
+[2025-11-20 16:53:07] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"63d5-42c3-9c05-cc7c2235c8c211044","CheckoutRequestID":"ws_CO_20112025165241260798825821","ResultCode":1037,"ResultDesc":"No response from user."}}}
+[2025-11-20 16:53:07] ❌ Payment failed: No response from user. (Code: 1037)
+[2025-11-20 16:53:17] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"8c9d-4530-905a-aac5b1fe5f4e2154","CheckoutRequestID":"ws_CO_20112025165311700798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKEEAP3UY"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120165316},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-20 16:53:17] ✅ Successfully updated transaction 221 as paid for phone 254798826821
+[2025-11-20 16:53:17] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 16:53:18] ✅ Connected to MikroTik successfully
+[2025-11-20 16:53:18] 🗑️ Removing existing user: 254798826821
+[2025-11-20 16:53:19] ✅ Removed 1 existing users
+[2025-11-20 16:53:19] 👤 Creating user: 254798826821 with password: TKKEEAP3UY
+[2025-11-20 16:53:20] ✅ User add command executed
+[2025-11-20 16:53:22] 🔍 Verification: Found 1 users
+[2025-11-20 16:53:22] 🎉 USER CREATION SUCCESS!
+[2025-11-20 16:53:22] 📋 User Details - Name: 254798826821 | Profile: TESTING | Server: hotspot1
+[2025-11-20 16:53:22] 🔌 Disconnected from MikroTik
+[2025-11-20 17:00:42] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"63d5-42c3-9c05-cc7c2235c8c211125","CheckoutRequestID":"ws_CO_20112025170033629798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TKKEEAP696"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251120170042},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-11-20 17:00:42] ✅ Successfully updated transaction 222 as paid for phone 254798826821
+[2025-11-20 17:00:42] 🔌 Attempting to connect to MikroTik at 10.8.0.10...
+[2025-11-20 17:00:43] ✅ Connected to MikroTik successfully
+[2025-11-20 17:00:43] 🗑️ Removing existing user: 254798826821
+[2025-11-20 17:00:44] ✅ Removed 0 existing users
+[2025-11-20 17:00:44] 👤 Creating user: 254798826821 with password: TKKEEAP696
+[2025-11-20 17:00:44] ✅ User add command executed
+[2025-11-20 17:00:47] 🔍 Verification: Found 1 users
+[2025-11-20 17:00:47] 🎉 USER CREATION SUCCESS!
+[2025-11-20 17:00:47] 📋 User Details - Name: 254798826821 | Profile: TESTING | Server: hotspot1
+[2025-11-20 17:00:47] 🔌 Disconnected from MikroTik
+[2025-11-23 15:27:49] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"e076-42ee-9eee-3d5e8c3e7c1c19964","CheckoutRequestID":"ws_CO_23112025152742656798826821","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+[2025-11-23 15:27:49] ❌ Payment failed: Request Cancelled by user. (Code: 1032)
+[2025-11-23 15:56:04] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"e076-42ee-9eee-3d5e8c3e7c1c20209","CheckoutRequestID":"ws_CO_23112025155556437798826821","ResultCode":1,"ResultDesc":"The balance is insufficient for the transaction."}}}
+[2025-11-23 15:56:04] ❌ Payment failed: The balance is insufficient for the transaction. (Code: 1)
+[2025-11-23 16:26:46] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"24bd-49d7-97db-56c7d3e91a6311115","CheckoutRequestID":"ws_CO_23112025162640841798826821","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+[2025-11-23 16:26:46] ❌ Payment failed: Request Cancelled by user. (Code: 1032)
+[2025-11-23 18:00:07] 📥 RAW INPUT: {"Body":{"stkCallback":{"MerchantRequestID":"ab5a-4ac7-bf19-3e70518a4fe81310","CheckoutRequestID":"ws_CO_23112025180001205798826821","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}
+[2025-11-23 18:00:07] ❌ Payment failed: Request Cancelled by user. (Code: 1032)

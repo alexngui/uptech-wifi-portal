@@ -1,0 +1,1 @@
+{"Body":{"stkCallback":{"MerchantRequestID":"5998-46a7-a4aa-5a37a83f21ad46986","CheckoutRequestID":"ws_CO_05102025220426359798826821","ResultCode":1032,"ResultDesc":"Request Cancelled by user."}}}

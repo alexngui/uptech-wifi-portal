@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UpTech WiFi Login</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0b132b, #1c2541, #3a506b);
+      color: #fff;
+      text-align: center;
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #4CAF50;
+    }
+    .loader {
+      border: 6px solid rgba(255, 255, 255, 0.2);
+      border-top: 6px solid #4CAF50;
+      border-radius: 50%;
+      width: 70px;
+      height: 70px;
+      animation: spin 1s linear infinite;
+      margin: 15px 0;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .msg {
+      opacity: 0.9;
+      margin-top: 10px;
+    }
+  </style>
+
+  <meta http-equiv="refresh" content="2; url='https://uptechwifi.duckdns.org/index.php'">
+</head>
+<body>
+  <div class="logo">UpTech WiFi</div>
+  <div class="loader"></div>
+  <p class="msg">Redirecting you to the secure login page...</p>
+</body>
+</html>

@@ -1,0 +1,31 @@
+[2025-10-16 16:08:14] ✅ Callback triggered
+[2025-10-16 16:08:14] {"Body":{"stkCallback":{"MerchantRequestID":"e017-41bc-9acf-27652a5156301112","CheckoutRequestID":"ws_CO_16102025170806382798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TJGEE7LTT4"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251016170812},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-10-16 16:08:14] ✅ Connected to MikroTik successfully
+[2025-10-16 16:08:14] 🧾 Checking profile: 'Testing'
+[2025-10-16 16:08:14] ✅ Verified MikroTik profile: 'Testing '
+[2025-10-16 16:08:14] ✅ Added user 'admin' with profile 'Testing '
+[2025-10-16 16:08:24] ⚠️ Could not auto-login 'admin' (host not found)
+[2025-10-16 16:08:25] ✅ Callback triggered
+[2025-10-16 16:08:25] {"Body":{"stkCallback":{"MerchantRequestID":"e017-41bc-9acf-27652a5156301112","CheckoutRequestID":"ws_CO_16102025170806382798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TJGEE7LTT4"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251016170812},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-10-16 16:08:25] ✅ Connected to MikroTik successfully
+[2025-10-16 16:08:25] 🧾 Checking profile: 'Testing'
+[2025-10-16 16:08:25] ✅ Verified MikroTik profile: 'Testing '
+[2025-10-16 16:08:25] ✅ Added user 'admin' with profile 'Testing '
+[2025-10-16 16:08:35] ⚠️ Could not auto-login 'admin' (host not found)
+[2025-10-16 16:08:36] ✅ Callback triggered
+[2025-10-16 16:08:36] {"Body":{"stkCallback":{"MerchantRequestID":"e017-41bc-9acf-27652a5156301112","CheckoutRequestID":"ws_CO_16102025170806382798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TJGEE7LTT4"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251016170812},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-10-16 16:08:36] ✅ Connected to MikroTik successfully
+[2025-10-16 16:08:36] 🧾 Checking profile: 'Testing'
+[2025-10-16 16:08:36] ✅ Verified MikroTik profile: 'Testing '
+[2025-10-16 16:08:36] ✅ Added user 'admin' with profile 'Testing '
+[2025-10-16 16:08:46] ⚠️ Could not auto-login 'admin' (host not found)
+[2025-10-16 16:12:09] ✅ Callback triggered
+[2025-10-16 16:12:09] {"Body":{"stkCallback":{"MerchantRequestID":"e017-41bc-9acf-27652a5156301181","CheckoutRequestID":"ws_CO_16102025171200805798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TJGEE7LVXH"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251016171208},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-10-16 16:12:09] ✅ Connected to MikroTik successfully
+[2025-10-16 16:12:09] 🧾 Checking profile: 'Testing'
+[2025-10-16 16:12:09] ✅ Verified MikroTik profile: 'Testing '
+[2025-10-16 16:12:10] ✅ Added user 'admin' with profile 'Testing '
+[2025-10-16 16:12:20] ⚠️ Could not auto-login 'admin' (host not found)
+[2025-10-16 16:12:20] ✅ Callback triggered
+[2025-10-16 16:12:20] {"Body":{"stkCallback":{"MerchantRequestID":"e017-41bc-9acf-27652a5156301181","CheckoutRequestID":"ws_CO_16102025171200805798826821","ResultCode":0,"ResultDesc":"The service request is processed successfully.","CallbackMetadata":{"Item":[{"Name":"Amount","Value":1},{"Name":"MpesaReceiptNumber","Value":"TJGEE7LVXH"},{"Name":"Balance"},{"Name":"TransactionDate","Value":20251016171208},{"Name":"PhoneNumber","Value":254798826821}]}}}}
+[2025-10-16 16:12:20] ⚠️ No pending transaction found for 254798826821
